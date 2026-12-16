@@ -10,7 +10,7 @@
 [![Localization](https://img.shields.io/badge/Localization-Simplified_Chinese-green)]()
 [![GitHub release (latest by date)](https://img.shields.io/github/v/release/Mr-Fu382/OpenBurningSuite-Chinese?color=blue&label=Release)](https://github.com/Mr-Fu382/OpenBurningSuite-Chinese/releases)
 
-**基于官方原版最新源码编译制作 (Based on the latest official source code)**
+**基于上游 OpenBurningSuite v1.0.0 源码制作 (Based on upstream OpenBurningSuite v1.0.0)**
 
 👉 **[点击这里访问原作者官方仓库 (Original Repository)](https://github.com/marcelofrau/OpenBurningSuite)**
 
@@ -22,25 +22,35 @@
 
 ## 📥 极速下载 (Download Now)
 
-**本汉化版由初中生开发者 Mr. Fu 独立编译制作。**
+**本简体中文版由 Mr. Fu 维护并编译。**
 
 ### 主下载渠道 (GitHub Releases)
-👉 **[点击此处，前往 Releases 页面底部的 Assets 附件区下载](https://github.com/Mr-Fu382/OpenBurningSuite-Chinese/releases/tag/v1.0.0)**
+👉 **[前往 Releases 页面下载](https://github.com/Mr-Fu382/OpenBurningSuite-Chinese/releases/tag/v1.0.0)**
 
-> 请将页面稍微向下滑动，找到 `Assets` 区域，点击所需的安装包即可下载。
-> *(注：如果您在国内，发现 GitHub 下载速度极慢或断开，请直接使用下方的备用通道)*
+### 发行包 (Assets)
 
-### ⚡ 备用极速通道 (Cloudflare R2 全球 CDN)
-**国内用户强烈建议使用以下 R2 极速直链，拒绝龟速！**
+GitHub Release 中的附件采用标准命名：
 
-| 类型 | 推荐人群 | 极速下载直链 |
+| 类型 | 下载 | 运行要求 |
 | :--- | :--- | :--- |
-| 🚀 **免安装绿色版 (独立版)**<br>*(自带 .NET 8，解压即用)* | **强烈推荐小白下载**，无需配置环境。 | [📦 点击下载 ZIP](https://github-download.1253510.com/OpenBurningSuite中文版/1.0.0/OpenBurningSuite-Chinese-独立版-自带%20.NET%208.zip) |
-| 💿 **安装程序版 (独立版)**<br>*(自带 .NET 8)* | 喜欢“下一步”安装到系统的用户。 | [⬇️ 点击下载 EXE](https://github-download.1253510.com/OpenBurningSuite中文版/1.0.0/OpenBurningSuite-汉化版-独立版-自带%20.NET%208.exe) |
-| 🍃 **免安装绿色版 (依赖版)**<br>*(需自备 .NET 8)* | 追求小体积，且电脑已装运行库。 | [📦 点击下载 ZIP](https://github-download.1253510.com/OpenBurningSuite中文版/1.0.0/OpenBurningSuite-Chinese-需要%20.NET%208%20Desktop%20Runtime.zip) |
-| ⚙️ **安装程序版 (依赖版)**<br>*(需自备 .NET 8)* | 体积最小，但未装运行库会报错。 | [⬇️ 点击下载 EXE](https://github-download.1253510.com/OpenBurningSuite中文版/1.0.0/OpenBurningSuite-汉化版-需要%20.NET%208%20Desktop%20Runtime.exe) |
+| 免安装绿色版（独立版） | [OpenBurningSuite-Chinese-win-x64.zip](https://github.com/Mr-Fu382/OpenBurningSuite-Chinese/releases/download/v1.0.0/OpenBurningSuite-Chinese-win-x64.zip) | 自带 .NET 8，解压即用 |
+| 安装程序版（独立版） | [OpenBurningSuite-Chinese-win-x64-Installer.exe](https://github.com/Mr-Fu382/OpenBurningSuite-Chinese/releases/download/v1.0.0/OpenBurningSuite-Chinese-win-x64-Installer.exe) | 自带 .NET 8 |
+| 免安装绿色版（依赖版） | [OpenBurningSuite-Chinese-win-x64-framework-dependent.zip](https://github.com/Mr-Fu382/OpenBurningSuite-Chinese/releases/download/v1.0.0/OpenBurningSuite-Chinese-win-x64-framework-dependent.zip) | 需自备 .NET 8 Desktop Runtime |
+| 安装程序版（依赖版） | [OpenBurningSuite-Chinese-win-x64-framework-dependent-Installer.exe](https://github.com/Mr-Fu382/OpenBurningSuite-Chinese/releases/download/v1.0.0/OpenBurningSuite-Chinese-win-x64-framework-dependent-Installer.exe) | 需自备 .NET 8 Desktop Runtime |
 
 > **⚠️ 运行提示：** 如果你下载的版本提示缺少 `.NET`，请前往微软官网下载安装 [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/zh-cn/download/dotnet/8.0)。
+
+### 校验下载 (Integrity)
+
+发布页提供 `SHA256SUMS.txt`，下载后可在 Windows 中校验：
+
+```powershell
+certutil -hashfile OpenBurningSuite-Chinese-win-x64.zip SHA256
+```
+
+其他平台可使用 `sha256sum -c SHA256SUMS.txt`。
+
+> 当前 Release 仅提供 **Windows x64** 构建；Linux/macOS 构建尚未提供。
 
 ---
 
@@ -51,6 +61,8 @@
 - **汉化与维护 (Localization)**: Mr. Fu
 
 **本项目是基于上述官方开源代码的衍生汉化分支 (Derivative Fork)。** 我们严格遵循原项目的开源精神，仅对用户界面（UI）进行了简体中文本地化，并进行了深度测试。若您想查阅最新功能开发或提交底层代码 Issue，请前往上述**原作者的官方仓库**。
+
+> 当前中文版基于上游 **v1.0.0** 源码；上游最新发布为 **v1.1.0**，后续将按兼容性推进同步。
 
 ---
 
@@ -90,7 +102,25 @@
 
 ---
 
-## 📄 许可证与汉化声明 (License & Localization)
+## 🛠 从源码构建 (Build from Source)
 
-- **原软件**：基于 **BSD 2-Clause License** 分发。请参阅原始 [`LICENSE`](LICENSE) 获取更多信息。
-- **汉化说明**：本仓库提供的汉化文本、排版优化及重打包程序，其相关权利归 **Mr. Fu** 所有。**严禁将本汉化包用于任何商业倒卖。** 若原作者认为本仓库的内容侵犯了其权益，请联系我，我将立即无条件下线。
+需要 **.NET 8 SDK**：
+
+```powershell
+dotnet build OpenBurningSuite/OpenBurningSuite.csproj -c Release
+```
+
+发布 Windows x64 自包含版本：
+
+```powershell
+dotnet publish OpenBurningSuite/OpenBurningSuite.csproj -c Release -r win-x64 --self-contained true -o publish
+```
+
+---
+
+## 📄 许可证与修改声明 (License & Modifications)
+
+- 本项目基于上游 **OpenBurningSuite** 的源码制作，原版权归 **SvenGDK** 所有，按 **BSD 2-Clause License** 分发。完整条款见 [`LICENSE`](LICENSE)。
+- 本仓库的界面中文翻译、排版调整及打包配置同样按 **BSD 2-Clause License** 分发。
+- 再分发源码或二进制文件时，请保留 `LICENSE` 与原版权声明，并在文档中注明修改内容。
+- 遇到翻译遗漏、乱码或界面布局问题，欢迎通过 [GitHub Issues](https://github.com/Mr-Fu382/OpenBurningSuite-Chinese/issues) 反馈。
