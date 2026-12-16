@@ -35,10 +35,10 @@
 
 | 类型 | 推荐人群 | 极速下载直链 |
 | :--- | :--- | :--- |
-| 🚀 **免安装绿色版 (独立版)**<br>*(自带 .NET 8，解压即用)* | **强烈推荐小白下载**，无需配置环境。 | [📦 点击下载 ZIP](https://github-download.1253510.com/OpenBurningSuite-Chinese/1.0.0/OpenBurningSuite-Chinese-独立版-自带%20.NET%208.zip) |
-| 💿 **安装程序版 (独立版)**<br>*(自带 .NET 8)* | 喜欢“下一步”安装到系统的用户。 | [⬇️ 点击下载 EXE](https://github-download.1253510.com/OpenBurningSuite-Chinese/1.0.0/OpenBurningSuite-汉化版-独立版-自带%20.NET%208.exe) |
-| 🍃 **免安装绿色版 (依赖版)**<br>*(需自备 .NET 8)* | 追求小体积，且电脑已装运行库。 | [📦 点击下载 ZIP](https://github-download.1253510.com/OpenBurningSuite-Chinese/1.0.0/OpenBurningSuite-Chinese-需要%20.NET%208%20Desktop%20Runtime.zip) |
-| ⚙️ **安装程序版 (依赖版)**<br>*(需自备 .NET 8)* | 体积最小，但未装运行库会报错。 | [⬇️ 点击下载 EXE](https://github-download.1253510.com/OpenBurningSuite-Chinese/1.0.0/OpenBurningSuite-汉化版-需要%20.NET%208%20Desktop%20Runtime.exe) |
+| 🚀 **免安装绿色版 (独立版)**<br>*(自带 .NET 8，解压即用)* | **强烈推荐小白下载**，无需配置环境。 | [📦 点击下载 ZIP](https://github-download.fuhaoyuan.tech/OpenBurningSuite-Chinese/1.0.0/OpenBurningSuite-Chinese-独立版-自带%20.NET%208.zip) |
+| 💿 **安装程序版 (独立版)**<br>*(自带 .NET 8)* | 喜欢“下一步”安装到系统的用户。 | [⬇️ 点击下载 EXE](https://github-download.fuhaoyuan.tech/OpenBurningSuite-Chinese/1.0.0/OpenBurningSuite-汉化版-独立版-自带%20.NET%208.exe) |
+| 🍃 **免安装绿色版 (依赖版)**<br>*(需自备 .NET 8)* | 追求小体积，且电脑已装运行库。 | [📦 点击下载 ZIP](https://github-download.fuhaoyuan.tech/OpenBurningSuite-Chinese/1.0.0/OpenBurningSuite-Chinese-需要%20.NET%208%20Desktop%20Runtime.zip) |
+| ⚙️ **安装程序版 (依赖版)**<br>*(需自备 .NET 8)* | 体积最小，但未装运行库会报错。 | [⬇️ 点击下载 EXE](https://github-download.fuhaoyuan.tech/OpenBurningSuite-Chinese/1.0.0/OpenBurningSuite-汉化版-需要%20.NET%208%20Desktop%20Runtime.exe) |
 
 > **⚠️ 运行提示：** 如果你下载的版本提示缺少 `.NET`，请前往微软官网下载安装 [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/zh-cn/download/dotnet/8.0)。
 
